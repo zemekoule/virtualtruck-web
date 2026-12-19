@@ -50,13 +50,13 @@ footer .brand{font-size:23px}
 footer .brand svg{width:42px}
 footer nav{font-size:15px;gap:23px}
 footer a:hover{color:#ffb38a}
-@media(min-width:1650px){.hero .wrap{width:86%;max-width:none}.copy{padding-bottom:12vw}.scene{max-height:100%;object-fit:fill}}
+@media(min-width:1650px){.hero .wrap{width:86%;max-width:none}.copy{padding-bottom:12vw}}
 @media(max-width:1050px){nav{gap:20px}.tools{gap:15px}.wrap{width:90%}.copy p{max-width:40vw}#projekt{gap:12px}article{padding:20px}article .button{font-size:14px;padding:12px}.tag{font-size:12px;padding:4px 8px}}
 @media(max-width:850px){header nav{display:none}#projekt{grid-template-columns:1fr;max-width:600px;gap:20px;padding:36px 0}article{padding:28px}.copy{padding:45px 0 95px}.copy p{font-size:16px;max-width:40vw}h1{font-size:6.9vw}.eyebrow{font-size:12px}}
 @media(max-width:700px){
 header .wrap{height:74px}.brand{font-size:23px;gap:6px}.brand svg{width:40px}.tools>a{padding:7px}.tools>a span{display:none}.langs{font-size:12px;gap:5px}.tools{gap:12px}
 .copy{padding:38px 0 0}.copy p{max-width:480px;font-size:17px;margin-bottom:21px}
-h1{font-size:min(13.6vw,76px);margin:17px 0}
+h1{font-size:min(12.6vw,76px);margin:17px 0}
 .scene{position:relative;width:186%;margin:-4% 0 0 -86%}
 .button{font-size:15px;padding:13px 20px}
 footer .wrap{flex-direction:column;gap:18px}footer nav{gap:15px;font-size:14px}
