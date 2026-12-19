@@ -1,0 +1,68 @@
+---
+const { label } = Astro.props;
+---
+<svg class="scene" viewBox="0 0 1440 620" xmlns="http://www.w3.org/2000/svg" aria-label={label} role="img">
+<defs>
+<linearGradient id="sun" x2="0" y2="1"><stop stop-color="#ffbf48"/><stop offset="1" stop-color="#ffdf82"/></linearGradient>
+<path id="pine" d="M0 0-13 36-7 34-21 62-12 59-30 93-4 89-4 108H4V89L30 93 12 59 21 62 7 34 13 36Z"/>
+<g id="grove"><use href="#pine" transform="translate(0 25) scale(.8)"/><use href="#pine" x="30"/><use href="#pine" transform="translate(61 37) scale(.7)"/><use href="#pine" transform="translate(85 18) scale(.9)"/></g>
+<g id="wheel"><ellipse rx="34" ry="48" fill="#0c2531"/><ellipse cx="9" rx="29" ry="47" fill="#132f39" stroke="#092430" stroke-width="4"/><ellipse cx="11" rx="19" ry="31" fill="#fff3cd"/><ellipse cx="14" rx="16" ry="27" fill="#8ca7a1"/><ellipse cx="16" rx="11" ry="21" fill="#163746"/><ellipse cx="19" rx="7" ry="13" fill="#dbe1c8"/></g>
+</defs>
+<circle cx="1070" cy="213" r="189" fill="url(#sun)"/>
+<g fill="#fffdf1"><path d="M618 183q19-19 53-17c8-30 42-38 61-28 25-66 111-53 121 8 31-13 49-2 59 18l102 19Z"/><path d="M1120 124l88-17q11-32 48-25c16-65 116-62 121 11q44-4 63 31Z"/></g>
+<path d="M778 63q17 0 24 11 8-18 25-21M844 84q11 0 15 7 6-10 15-12M1296 168q13-1 20 9 5-12 17-14" stroke="#24464b" stroke-width="4" stroke-linecap="round" fill="none"/>
+<path fill="#a3c8bd" d="m521 422 170-147 27 3 98-92 85 77 103-79 117 97 164-94 32 14 67-58 56 33v377H521Z"/>
+<path fill="#fff8de" d="m743 255 73-69 76 69-49-25 11 25-45-39-5 24-11-9zm591-69 50-43 56 33v20l-49-31-9 13-9-5z"/>
+<path fill="#73a99f" d="m402 489 270-138 78-63 63 35 128-106 300 129 199-117v320H402Z"/>
+<path fill="#468980" d="M0 475q112 5 241 58 147 36 306-67t197-91l180-46 516-52v343H0Z"/>
+<g fill="#34776d">
+<use href="#grove" transform="translate(550 402) scale(.8)"/>
+<use href="#grove" transform="translate(630 375) scale(.8)"/>
+<use href="#grove" transform="translate(710 349) scale(.8)"/>
+<use href="#grove" transform="translate(790 322) scale(.8)"/>
+<use href="#grove" transform="translate(1300 270) scale(.8)"/>
+<use href="#grove" transform="translate(1380 240) scale(.8)"/>
+</g>
+<path fill="#23605a" d="M0 494q253 14 427 71 184-94 370-140l643-91v286H0Z"/>
+<g fill="#1b544f"><use href="#grove" transform="translate(680 354)"/><use href="#pine" transform="translate(671 303) scale(1.7)"/><use href="#grove" transform="translate(558 390)"/><use href="#grove" transform="translate(-21 425) scale(1.16)"/><use href="#pine" transform="translate(1419 103) scale(3.2)"/></g>
+<path fill="#edb848" d="M0 539Q362 610 645 466L1440 367V620H0Z"/>
+<path fill="#f9da79" d="m178 586 587-124-158-11-231 87z"/>
+<path fill="#203e46" d="M-50 620 1440 367v253Z"/>
+<path fill="#fff1cb" d="m0 620 1160-200L95 620zm482 0 350-70 110-4-328 74zm580-119 186-37 53-1-175 38zm295-60 83-17v6l-55 12z"/>
+<path fill="#102c36" d="m596 537 694-42 150-39v-58l-428 47Z"/>
+<!-- Návěs -->
+<path fill="#142e37" d="m1008 333 356 15v55l-365 67z"/>
+<use href="#wheel" transform="translate(1280 402) scale(.64)"/><use href="#wheel" transform="translate(1322 396) scale(.6)"/>
+<g stroke="#122f39" stroke-width="6" stroke-linejoin="round">
+<path fill="#aec5be" d="m905 209 180-47 273 71v138l-291 31-162-10Z"/>
+<path fill="#fffbea" d="m1085 162 273 71v138l-273 28Z"/>
+<path fill="#f65a26" d="m1085 366 273-18v23l-273 28Z"/>
+</g>
+<path fill="#e7dfc3" d="m1093 175 260 63v7l-260-59z"/>
+<g transform="matrix(.92 .07 0 1 1120 249)"><svg width="51" height="40" color="#e94b22"><use href="#mark"/></svg><text x="54" y="30" fill="#14333b" font-family="DM Sans Variable, Arial, sans-serif" font-size="29" font-weight="1000" letter-spacing="-1.7">virtualtruck</text></g>
+<path d="m1100 408 120-14v17l-120 16Z" fill="#98aba4"/>
+<use href="#wheel" transform="translate(1051 445) scale(.95)"/><use href="#wheel" transform="translate(1113 435) scale(.85)"/>
+<use href="#wheel" transform="translate(774 464) scale(.92)"/>
+<!-- Kabina -->
+<g stroke="#102e39" stroke-width="7" stroke-linejoin="round">
+<path fill="#ba371a" d="m939 198 61 19 30 55 5 163-36 17-55 33-27-212Z"/>
+<path fill="#f95721" d="m728 290 20-46q4-13 21-16l153-32q18-4 27 10l21 49-15 232-234-24Z"/>
+<path fill="#ff7831" d="m720 365 240-7-5 129-239-22Z"/>
+<path fill="#153542" d="m736 289 204-29-1 83-208 9Z"/>
+<path fill="#255162" d="m969 268 39 15 2 62-44-4Z"/>
+<path fill="#f14719" d="m719 365 231-9-2 57-231-3Z"/>
+<path fill="#12323c" d="m753 376 158-3-7 91-149-10Z"/>
+</g>
+<path fill="#366479" d="m749 298 170-24-54 66-123 4Z"/>
+<path fill="#618a93" d="m749 298 96-14-55 59-48 1zm117-17 20-3-55 64h-20z"/>
+<path fill="#ffad54" d="m749 266 13-22 164-36 8 10-162 39-9 7z"/>
+<path stroke="#112f38" stroke-width="9" stroke-linecap="round" d="m722 287 230-34m-209 43-34 7v24m226-41 47 4v30"/>
+<rect x="699" y="308" width="21" height="46" rx="7" fill="#112f38"/><rect x="968" y="297" width="27" height="49" rx="7" fill="#112f38"/>
+<path stroke="#638381" stroke-width="5" d="m764 390 136-2m-135 16h133m-133 14 132 3m-131 11 130 5m-129 8 128 6"/>
+<path fill="#fff5ce" stroke="#102e39" stroke-width="5" d="m717 415 29 1 2 22-32-3zm201 4 29 1-1 28-30-4Z"/>
+<path fill="#14333b" d="m710 451 242 21-1 25-242-26z"/>
+<path fill="#ffb448" d="m792 465 50 5v10l-50-5z"/>
+<path d="M956 465q4-67 41-67 24 1 29 46" fill="#122d38" stroke="#102e39" stroke-width="8"/>
+<use href="#wheel" transform="translate(988 461)"/>
+<path d="m982 364 18-1" stroke="#122d38" stroke-linecap="round" stroke-width="7"/>
+</svg>
