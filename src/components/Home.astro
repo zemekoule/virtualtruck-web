@@ -1,0 +1,77 @@
+---
+import '@fontsource-variable/dm-sans';
+import '../styles.css';
+import Icons from './Icons.astro';
+import Scene from './Scene.astro';
+import { APP_URL, PLANNER_DOWNLOAD, REPOS, texts, type Lang } from '../i18n';
+
+const { lang } = Astro.props as { lang: Lang };
+const t = texts[lang];
+const home = lang === 'cs' ? '/' : '/en/';
+---
+<!doctype html>
+<html lang={lang}>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{t.title}</title>
+<meta name="description" content={t.description}>
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="alternate" hreflang="cs" href={new URL('/', Astro.site)}>
+<link rel="alternate" hreflang="en" href={new URL('/en/', Astro.site)}>
+</head>
+<body>
+<Icons />
+<header><div class="wrap">
+<a class="brand" href={home}><svg><use href="#mark"/></svg>virtualtruck</a>
+<nav aria-label={t.navLabel}><a href="#plugin">{t.nav.plugin}</a><a href="#aplikace">{t.nav.app}</a><a href="#planner">{t.nav.planner}</a></nav>
+<div class="tools">
+<div class="langs">
+<a href="/" hreflang="cs" aria-current={lang === 'cs' ? 'page' : undefined}>CZ</a> <i>/</i>
+<a href="/en/" hreflang="en" aria-current={lang === 'en' ? 'page' : undefined}>EN</a>
+</div>
+<a class="repo" href="#github" aria-label={t.reposLabel}><svg class="icon git"><use href="#giticon"/></svg><span>GitHub</span></a>
+</div>
+</div></header>
+<main>
+<section class="hero">
+<div class="wrap copy">
+<div class="eyebrow">{t.eyebrow}</div>
+<h1>{t.heading[0]}<br><span>{t.heading[1]}<svg viewBox="0 0 50 50" fill="none" stroke="currentColor" stroke-width="6" stroke-linecap="round"><path d="M6 21 12 5M20 30l18-16M27 44l17-4"/></svg></span></h1>
+<p set:html={t.intro} />
+<div class="hero-actions">
+<a class="button" href="#projekt">{t.explore} <svg class="icon" viewBox="0 0 24 24"><path d="M12 3v17m-7-7 7 7 7-7"/></svg></a>
+<a class="button download" href={PLANNER_DOWNLOAD}>{t.downloadPlanner} <svg class="icon" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 16v5h16v-5"/></svg></a>
+</div>
+</div>
+<Scene label={t.sceneLabel} />
+</section>
+<div id="projekt" class="wrap">
+<article id="plugin">
+<div class="meta"><svg class="tile" viewBox="0 0 40 40"><path d="M3 28V9h22v19H14m-11 0h3m19-13h6l6 8v5h-3m-9-5h12M7 18h4l3-5 3 10 2-5h3"/><circle cx="10" cy="29" r="4"/><circle cx="30" cy="29" r="4"/></svg><span class="tag">{t.plugin.tag}</span></div>
+<h2>{t.nav.plugin}</h2>
+<p>{t.plugin.text}</p>
+<div class="actions"><a class="repo" href={REPOS.plugin}><svg class="icon git"><use href="#giticon"/></svg>GitHub · MIT</a></div>
+</article>
+<article id="aplikace">
+<div class="meta"><svg class="tile" viewBox="0 0 40 40"><circle cx="20" cy="15" r="11"/><path d="m12 23-5 12 7-2 4 4 3-11m7-3 5 12-7-2-4 4-2-7m0-21 2 4 4 .5-3 3 .7 4.5-3.7-2-3.7 2 .7-4.5-3-3 4-.5Z"/></svg><span class="tag">{t.app.tag}</span></div>
+<h2>{t.nav.app}</h2>
+<p>{t.app.text}</p>
+<small>{t.app.note}</small>
+<div class="actions"><a class="button" href={APP_URL}>{t.app.open} <svg class="icon" viewBox="0 0 24 24"><use href="#out"/></svg></a>
+<a class="repo" href={REPOS.app}><svg class="icon git"><use href="#giticon"/></svg>GitHub · GPL-3.0</a></div>
+</article>
+<article id="planner">
+<div class="meta"><svg class="tile" viewBox="0 0 40 40"><rect x="7" y="4" width="26" height="28" rx="5"/><path d="M7 11h26M7 23h26M12 27h2m12 0h2M11 33v3h4v-3m10 0v3h4v-3M4 13v6m32-6v6M17 7.5h6"/></svg><span class="tag">{t.planner.tag}</span></div>
+<h2>{t.nav.planner}</h2>
+<p>{t.planner.text}</p>
+<small>{t.planner.note}</small>
+<div class="actions"><a class="button download" href={PLANNER_DOWNLOAD}>{t.planner.download} <svg class="icon" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 16v5h16v-5"/></svg></a>
+<a class="repo" href={REPOS.planner}><svg class="icon git"><use href="#giticon"/></svg>GitHub</a></div>
+</article>
+</div>
+</main>
+<footer id="github"><div class="wrap"><a class="brand" href={home}><svg><use href="#mark"/></svg>virtualtruck</a>
+<nav aria-label={t.footerLabel}><a href={REPOS.plugin}>{t.nav.plugin}</a><a href={REPOS.app}>{t.nav.app}</a><a href={REPOS.planner}>{t.nav.planner}</a></nav></div></footer>
+</body>
+</html>
